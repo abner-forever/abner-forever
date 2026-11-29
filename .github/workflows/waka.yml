@@ -2,8 +2,9 @@ name: Waka Readme
 
 on:
   workflow_dispatch:
-  # Do not run on push: this workflow commits README metric updates, and a
-  # push trigger would immediately start another metric update loop.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/waka.yml']
   schedule:
     # Run once per day at 00:00 UTC.
     - cron: '0 0 * * *'
@@ -22,6 +23,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Validate required secrets
         env:
@@ -45,6 +48,8 @@ jobs:
           # waka-readme-stats needs a user PAT. The built-in github.token is
           # a GitHub App installation token and fails on GET /user with 403.
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          # Use the job's repository-scoped token to push the generated README.
+          PUSH_TOKEN: ${{ github.token }}
           SHOW_PROJECTS: "False" # Hide WakaTime projects.
           SHOW_LOC_CHART: "False"
           SHOW_TIMEZONE: "False" # Hide local timezone.
