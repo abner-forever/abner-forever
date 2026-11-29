@@ -93,7 +93,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 ? Used in GitHub's Storage 
+> 📦 72.7 kB Used in GitHub's Storage 
  > 
 > 🏆 626 Contributions in the Year 2026
  > 
@@ -101,7 +101,7 @@
  > 
 > 📜 43 Public Repositories 
  > 
-> 🔑 0 Private Repositories 
+> 🔑 2 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
@@ -156,7 +156,7 @@ HTML                     2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 08:26:13 UTC
+ Last Updated on 29/11/2026 08:53:25 UTC
 <!--END_SECTION:waka-->
 
 ---
